@@ -17,7 +17,7 @@ const server = http.createServer((req, res) => {
     <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Práctica Entrega Continua | DevOps</title>
+      <title>Continuacion de Práctica Entrega Continua | DevOps</title>
       <style>
         * {
           box-sizing: border-box;
@@ -157,10 +157,10 @@ const server = http.createServer((req, res) => {
       <main class="card">
         <div class="badge">
           <span class="dot"></span>
-          En producción · Despliegue Automático v2.0
+          En producción · Despliegue Automático
         </div>
 
-        <h1>¡Hola Mundo desde Docker y Render!</h1>
+        <h1>¡Hola Mundo!</h1>
         <p class="subtitle">
           Aplicación web desplegada automáticamente con flujo completo de
           <strong>Entrega Continua (CI/CD)</strong>.
@@ -176,23 +176,8 @@ const server = http.createServer((req, res) => {
           <span class="step">Render</span>
         </div>
 
-        <section class="grid">
-          <div class="info-box">
-            <div class="info-label">Entorno</div>
-            <div class="info-value">Node.js ${process.version}</div>
-          </div>
-          <div class="info-box">
-            <div class="info-label">Contenedor</div>
-            <div class="info-value">${os.hostname()}</div>
-          </div>
-          <div class="info-box">
-            <div class="info-label">Última carga</div>
-            <div class="info-value">${fechaUTC}</div>
-          </div>
-        </section>
-
         <footer class="footer">
-          Práctica de Entrega Continua · Electiva 2 DevOps
+          Continuación de Práctica de Entrega Continua · Electiva 2 DevOps
         </footer>
       </main>
     </body>
